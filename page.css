@@ -23,11 +23,9 @@ header {
 nav ul {
   list-style: none;
   margin-top: 1rem;
-}
-
-nav li {
-  display: inline-block;
-  margin: 0 0.75rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
 }
 
 nav a {
@@ -57,8 +55,24 @@ h2 {
   margin-bottom: 0.75rem;
 }
 
+.grille-projets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
 article {
-  margin-bottom: 1rem;
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+}
+article h3 {
+  margin-bottom: 0.5rem;
+}
+
+section a {
+  color: #8b1e3f;
 }
 
 /* Pied de page */
@@ -66,4 +80,54 @@ footer {
   text-align: center;
   padding: 1rem;
   color: #555;
+}
+.liens-contact {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.liens-contact a {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border: 2px solid #8b1e3f;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.liens-contact a:hover {
+  background-color: #8b1e3f;
+  color: white;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 1.5rem 1rem;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    gap: 0.75rem 1rem;
+  }
+
+  main {
+    padding: 0.5rem;
+  }
+
+  section {
+    padding: 1rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+  }
+
+  .grille-projets {
+    grid-template-columns: 1fr;
+  }
 }
