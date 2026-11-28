@@ -1,61 +1,149 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Térence Gault-Perdereau - Portfolio BTS SIO</title>
-    <meta name="description" content="Portfolio d'un étudiant en BTS SIO : projets, veille technologique et contact.">
-    <link rel="stylesheet" href="page.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Térence Gault-Perdereau, étudiant en BTS SIO. Découvrez ses projets, son profil et ses coordonnées.">
+  <meta name="theme-color" content="#101a2b">
+  <title>Térence Gault-Perdereau — Portfolio BTS SIO</title>
+  <link rel="stylesheet" href="page.css">
 </head>
 <body>
-  <header>
-    <h1>Térence Gault-Perdereau</h1>
-    <p>Étudiant en BTS SIO</p>
-    <nav>
-      <ul>
-        <li><a href="#profil">Profil</a></li>
-        <li><a href="#projets">Projets</a></li>
-        <li><a href="#veille">Veille techno</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Retour à l'accueil">
+      <span class="brand-mark" aria-hidden="true">TG</span>
+      <span>Térence Gault-Perdereau</span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#profil">À propos</a>
+      <a href="#projets">Projets</a>
+      <a href="#veille">Veille</a>
+      <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
-    <section id="profil">
-      <h2>Profil</h2>
-      <p>Présente-toi en 2 ou 3 phrases.</p>
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Portfolio · BTS SIO</p>
+        <h1 id="hero-title">Le numérique,<br>avec <span>curiosité</span><br>et méthode.</h1>
+        <p class="hero-description">
+          Je suis Térence, étudiant en BTS Services Informatiques aux Organisations.
+          J’explore la création web, les bases de données et les enjeux de sécurité
+          à travers des projets concrets.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Découvrir mes projets <span aria-hidden="true">↘</span></a>
+          <a class="button button-quiet" href="mailto:terencegaultperdereau@gmail.com">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-label="Profil étudiant en informatique">
+        <div class="card-topline"><span>PROFIL</span><span>01 / 04</span></div>
+        <div class="orbit" aria-hidden="true">
+          <span class="orbit-ring orbit-ring-one"></span>
+          <span class="orbit-ring orbit-ring-two"></span>
+          <span class="orbit-core">TG</span>
+          <span class="orbit-point"></span>
+        </div>
+        <p class="card-caption">Apprendre. Construire.<br>Progresser.</p>
+        <span class="card-index" aria-hidden="true">FR — 2026</span>
+      </div>
+      <div class="hero-footer"><span>Étudiant en informatique</span><span>Curieux par nature <span class="accent">✳</span></span></div>
     </section>
 
-    <section id="projets">
-      <h2>Projets</h2>
-      <div class="grille-projets">
-        <article>
-          <h3>Base de données d'authentification (MySQL)</h3>
-          <p>Nous avons créé une base de données sur phpstorm en utilisant MySQL pour que l'orsque de l'utilisateur se connecte nous gardions leurs identifiants , leur e-mail ainsi que leur mot de passe.</p>
-          <p>L'objectif est de garder toutes ces informations  mais que toutes ne soient pas divulguées et divulgables.</p>
+    <section class="section profile-section" id="profil" aria-labelledby="profile-title">
+      <div class="section-heading">
+        <p class="eyebrow">01 — À propos</p>
+        <h2 id="profile-title">Un profil en<br><span>construction.</span></h2>
+      </div>
+      <div class="profile-content">
+        <p class="lead">
+          J’aime comprendre comment les outils numériques fonctionnent,
+          puis transformer cette curiosité en réalisations utiles.
+        </p>
+        <p>
+          Dans le cadre de mon BTS SIO, je développe mes compétences en
+          informatique à travers la conception de sites web et le travail
+          sur les bases de données. Je m’intéresse également aux failles de
+          sécurité et aux évolutions du secteur.
+        </p>
+        <div class="skill-list" aria-label="Domaines explorés">
+          <span>Développement web</span>
+          <span>Bases de données</span>
+          <span>Veille technologique</span>
+          <span>Sécurité numérique</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projets" aria-labelledby="projects-title">
+      <div class="section-heading section-heading-row">
+        <div>
+          <p class="eyebrow">02 — Sélection</p>
+          <h2 id="projects-title">Des idées mises<br><span>en pratique.</span></h2>
+        </div>
+        <p class="section-note">Quelques projets réalisés durant mon parcours.</p>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-card-featured">
+          <div class="project-meta"><span>01 / BASE DE DONNÉES</span><span class="project-symbol" aria-hidden="true">↗</span></div>
+          <div class="project-visual visual-database" aria-hidden="true">
+            <span class="db-node db-node-main">UTILISATEUR</span>
+            <span class="db-line"></span>
+            <span class="db-node db-node-small">IDENTIFIANT</span>
+            <span class="db-node db-node-small">E-MAIL</span>
+            <span class="db-node db-node-small">MOT DE PASSE</span>
+          </div>
+          <h3>Gestion des comptes utilisateurs</h3>
+          <p>Conception d’une base de données MySQL pour organiser les informations d’un compte et réfléchir à la confidentialité des données.</p>
+          <div class="tag-list"><span>MySQL</span><span>Modélisation</span><span>Données</span></div>
         </article>
-        <article>
-          <h3>Hotel Neptune</h3>
-          <p>L'objectif était de créer un site web en partant de rien pour un  hotel  ou nous devions implémenter une réservation en ligne , les disponibilités des chambres ainsi que les informations sur les services proposés et les tarifs.</p>
+        <article class="project-card">
+          <div class="project-meta"><span>02 / CRÉATION WEB</span><span class="project-symbol" aria-hidden="true">↗</span></div>
+          <div class="project-visual visual-hotel" aria-hidden="true">
+            <span class="hotel-label">HÔTEL<br><strong>NEPTUNE</strong></span>
+            <span class="hotel-sun"></span>
+            <span class="hotel-horizon"></span>
+            <span class="hotel-building"></span>
+          </div>
+          <h3>Hôtel Neptune</h3>
+          <p>Création d’un site web pour un hôtel, avec pour objectifs de présenter ses services et tarifs et de proposer un parcours de réservation.</p>
+          <div class="tag-list"><span>Web</span><span>Expérience utilisateur</span><span>Réservation</span></div>
         </article>
       </div>
     </section>
 
-    <section id="veille">
-      <h2>Veille technologique</h2>
-      <p>En ce moment je suis l'actualité sur les différentes failles de sécurité des site web ou applications, ainsi que les nouveautés au niveau des grandes entreprises telles que Nvidia ou AMD.</p>
+    <section class="section watch-section" id="veille" aria-labelledby="watch-title">
+      <div class="watch-mark" aria-hidden="true">↗</div>
+      <div>
+        <p class="eyebrow">03 — Rester informé</p>
+        <h2 id="watch-title">La tech ne<br>s’arrête jamais.</h2>
+      </div>
+      <div class="watch-content">
+        <p>
+          Ma veille porte sur les failles de sécurité des sites et applications,
+          ainsi que sur les nouveautés des acteurs du matériel informatique,
+          comme NVIDIA et AMD.
+        </p>
+        <span class="watch-topics"><span>CYBERSÉCURITÉ</span><span>TECHNOLOGIE</span><span>ACTUALITÉ</span></span>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Email : <a href="mailto:terencegaultperdereau@gmail.com">terencegaultperdereau@gmail.com</a></p>
-      <p><a href="https://github.com/terencegaultperdereau-hub">Mon GitHub</a></p>
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <p class="eyebrow">04 — Contact</p>
+      <h2 id="contact-title">Et si on<br><span>échangeait ?</span></h2>
+      <p>Une question, une opportunité ou simplement envie de discuter informatique ?</p>
+      <div class="contact-links">
+        <a class="button button-primary" href="mailto:terencegaultperdereau@gmail.com">terencegaultperdereau@gmail.com <span aria-hidden="true">↗</span></a>
+        <a class="button button-outline" href="https://github.com/terencegaultperdereau-hub" target="_blank" rel="noopener noreferrer">Voir mon GitHub <span aria-hidden="true">↗</span></a>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Gault-Perdereau</p>
+  <footer class="site-footer">
+    <a class="brand" href="#accueil"><span class="brand-mark" aria-hidden="true">TG</span><span>Térence Gault-Perdereau</span></a>
+    <p>Portfolio personnel <span aria-hidden="true">·</span> 2026</p>
+    <a class="back-to-top" href="#accueil">Retour en haut ↑</a>
   </footer>
 </body>
 </html>
